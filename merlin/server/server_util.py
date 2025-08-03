@@ -44,13 +44,13 @@ def valid_ipv4(ip: str) -> bool:  # pylint: disable=C0103
     if not ip:
         return False
 
-    arr = ip.split(".")
-    if len(arr) != 4:
+    arr = ip.split(":")
+    if len(arr) != 6:
         return False
 
-    for i in arr:
-        if int(i) < 0 or int(i) > 255:
-            return False
+#    for i in arr:
+#        if int(i) < 0 or int(i) > 255:
+#            return False
 
     return True
 
